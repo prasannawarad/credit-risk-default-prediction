@@ -11,6 +11,21 @@ End-to-end supervised learning on loan records: the notebook frames default pred
 
 ---
 
+## Tech Stack
+
+| Category | Tools |
+|----------|-------|
+| Language | Python 3 |
+| ML & Modeling | scikit-learn, XGBoost, imbalanced-learn |
+| Data Processing | Pandas, NumPy |
+| Visualization | Matplotlib, Seaborn |
+| Imbalance Handling | SMOTE (imblearn) |
+| Clustering | PCA, K-Means (sklearn) |
+| Environment | Jupyter Notebook |
+| Version Control | Git, GitHub |
+
+---
+
 ## Dataset
 
 Executed load (see notebook):
